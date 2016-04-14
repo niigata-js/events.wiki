@@ -27,6 +27,7 @@ http://niigata-js.connpass.com/event/30180/
 13:20 |開場
 13:30 || Niigata.jsについて
 13:40 |@circled9| ビルド職人の朝は早い（仮題）
-13:55 |発表/LT募集中!
+13:55 |@ooooooo_q| Excel出力をlivereloadで開発する（仮題）
+14:15 |発表/LT募集中!
 16:20 |撤収
 
