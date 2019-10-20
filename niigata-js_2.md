@@ -27,4 +27,5 @@ connpassで参加を受け付けています。
 .      |@circled9 | （未定）
 .      |@ushiboy  | （未定）
 .      |@yukilab  | （未定）
+.      |@ooooooo_q | 多分npm auditについて
 17:30 |          | 片付け、会場移動
