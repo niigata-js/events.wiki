@@ -13,7 +13,7 @@
 
 ## 参加方法
 
-connpassで参加を受け付けています。
+[connpass](https://niigata-js.connpass.com/event/151492/)で参加を受け付けています。
 
 ## タイムテーブル
 
