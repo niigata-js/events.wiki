@@ -28,4 +28,5 @@
 .      |@ushiboy  | （未定）
 .      |@yukilab  | （未定）
 .      |@ooooooo_q | 多分npm auditについて
+.      |@kam1nchu | （未定）
 17:30 |          | 片付け、会場移動
